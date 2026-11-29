@@ -77,4 +77,4 @@ Projeto-Betshow/
 
 **Autor:** Jorge R. Barbosa  
 **GitHub:** [JorgeRamalho](https://github.com/JorgeRamalho)  
-**LinkedIn:** [jorge-r-barbosa](https://www.linkedin.com/in/jorge-ramalho-barbosa-aabb0417b/)
+**LinkedIn:** [jorge-ramalho-barbosa-aabb0417b](https://www.linkedin.com/in/jorge-ramalho-barbosa-aabb0417b/)
